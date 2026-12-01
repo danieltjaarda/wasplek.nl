@@ -1,0 +1,9 @@
+# Vercel Pro plan (1GB limit) - videos included
+Output/
+tests/
+test-results/
+playwright-report/
+playwright.config.ts
+*.code-workspace
+*.md
+!README.md

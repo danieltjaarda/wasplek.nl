@@ -1,0 +1,128 @@
+{
+  "Dubbel-1.0": {
+    "tagline": "Compact, met de wasmand op hoogte",
+    "kern": "Wasmachine en droger staan naast elkaar op werkhoogte. Onder elke machine zit een uittrekbare plank waar je de wasmand op zet, met daaronder opbergruimte voor wasmiddel en strijkspullen.",
+    "gebruik": "Dit is de lage uitvoering van 162 cm, zonder bovenkasten. Daardoor past hij ook onder een schuin dak, een raam of leidingen.",
+    "plusTagline": "Laag model, met extra zijkasten",
+    "plus": "De machines staan naast elkaar op werkhoogte, met uittrekbare planken voor de wasmand eronder. In de zijkasten is plek voor alles wat niet onder de machines past, zoals handdoeken, wasnetjes en voorraad wasmiddel."
+  },
+  "Dubbel-2.0": {
+    "tagline": "Opbergruimte boven én onder de machines",
+    "kern": "Wasmachine en droger staan naast elkaar op werkhoogte, elk met een uittrekbare plank voor de wasmand eronder. Boven de machines zitten bovenkasten voor spullen die je niet elke dag pakt, zoals strijkgoed of schoonmaakmiddelen.",
+    "gebruik": "De kast is 135 cm breed en gebruikt vooral de hoogte. Handig als je weinig muurbreedte hebt en toch veel wilt opbergen.",
+    "plusTagline": "Bovenkasten, uittrekbare planken en zijkasten",
+    "plus": "Boven de machines zitten bovenkasten, eronder de uittrekbare planken voor de wasmand. De zijkasten maken er een complete kastenwand van, met ruimte voor strijkgoed, schoonmaakmiddelen en je voorraad."
+  },
+  "Dubbel-3.0": {
+    "tagline": "Met een kast links van de machines",
+    "kern": "Naast de wasmachine en droger op werkhoogte heeft deze kast links een extra kastgedeelte. Onder de machines zitten de uittrekbare planken en opbergruimte.",
+    "gebruik": "Het linkerdeel is bedoeld voor wasmiddel, wasnetjes of het strijkijzer, zodat er niets meer los op de machines staat. Heb je de ruimte liever rechts? Kijk dan naar de Dubbel 5.0.",
+    "plusTagline": "Kast links en extra zijkasten",
+    "plus": "Deze lage opstelling van 162 cm heeft al een kast links van de machines en krijgt er hier extra zijkasten bij. Zo verdeel je wasmiddel, strijkspullen en schoonmaakmiddelen over meerdere kasten."
+  },
+  "Dubbel-4.0": {
+    "tagline": "Boven, onder en links opbergruimte",
+    "kern": "Deze kast combineert bovenkasten met een zijkast aan de linkerkant. Wasmachine en droger staan op werkhoogte, elk met een uittrekbare plank eronder.",
+    "gebruik": "Handdoeken en voorraad gaan in de bovenkasten, hoge spullen in de zijkast. Dezelfde opstelling met de kast rechts is de Dubbel 6.0.",
+    "plusTagline": "Bovenkasten, kast links en extra zijkasten",
+    "plus": "De opstelling met bovenkasten en een kast links wordt hier breder met extra zijkasten. Wasmanden, handdoeken, wasmiddel en schoonmaakspullen krijgen elk een eigen kast."
+  },
+  "Dubbel-5.0": {
+    "tagline": "Met een kast rechts van de machines",
+    "kern": "De gespiegelde versie van de Dubbel 3.0: het extra kastgedeelte zit hier rechts van de machines. Wasmachine en droger staan op werkhoogte, met de uittrekbare planken eronder.",
+    "gebruik": "Kies deze uitvoering als je rechts van de aansluitingen de meeste ruimte hebt, of als je daar het makkelijkst bij kunt.",
+    "plusTagline": "Kast rechts en extra zijkasten",
+    "plus": "Een lage opstelling met een kast rechts van de machines en daarbij extra zijkasten. Genoeg ruimte voor een wasrekje, handdoeken en je voorraad, zonder dat de kast hoger wordt dan 162 cm."
+  },
+  "Dubbel-6.0": {
+    "tagline": "Boven, onder en rechts opbergruimte",
+    "kern": "Bovenkasten en een zijkast aan de rechterkant, met de wasmachine en droger op werkhoogte ertussen. Onder elke machine zit een uittrekbare plank voor de wasmand.",
+    "gebruik": "Bedoeld voor wie veel kwijt moet en de wasruimte toch strak wil houden. Met de zijkast links heet deze opstelling Dubbel 4.0.",
+    "plusTagline": "Bovenkasten, kast rechts en extra zijkasten",
+    "plus": "Bovenkasten, een kast rechts van de machines en extra zijkasten: bijna alles in je wasruimte verdwijnt achter een deur. De uittrekbare planken onder de machines blijven."
+  },
+  "Dubbel-7.0": {
+    "tagline": "Links én rechts een kast",
+    "kern": "Aan beide kanten van de machines zit een kastgedeelte. Zo kun je spullen scheiden, bijvoorbeeld schoonmaakmiddelen links en wasmiddel rechts.",
+    "gebruik": "De opstelling is symmetrisch en 162 cm hoog. Onder de wasmachine en de droger zitten de uittrekbare planken voor je wasmand.",
+    "plusTagline": "Kasten links en rechts, plus extra zijkasten",
+    "plus": "De symmetrische opstelling met een kast aan beide kanten wordt met extra zijkasten nog breder. Het model blijft 162 cm hoog en past daardoor ook onder een raam of schuin dak."
+  },
+  "Dubbel-8.0": {
+    "tagline": "Rondom opbergruimte",
+    "kern": "De meest complete kast uit de Dubbel-serie: opbergruimte onder, boven, links en rechts van de machines, met de uittrekbare planken voor de wasmand.",
+    "gebruik": "Van wasmiddel en handdoeken tot de strijkplank: alles krijgt een vaste plek achter een deur.",
+    "plusTagline": "Rondom opbergruimte, plus extra zijkasten",
+    "plus": "Opbergruimte onder, boven, links en rechts van de machines, en daar komen extra zijkasten bij. Met 335 cm is dit een kastenwand voor een brede wasruimte of bijkeuken."
+  },
+  "Stapel-1.0": {
+    "tagline": "Wasmachine en droger boven elkaar",
+    "kern": "De droger staat boven de wasmachine in een stevig frame. Dat scheelt vloerruimte ten opzichte van twee machines naast elkaar. Op de uittrekbare plank vouw of sorteer je de was.",
+    "gebruik": "Bedoeld voor een kleine wasruimte waar je de hoogte moet gebruiken.",
+    "plusTagline": "Gestapeld, met extra zijkasten",
+    "plus": "De droger staat boven de wasmachine, met een uittrekbare plank om de was op te vouwen. De zijkasten geven de opbergruimte die een gestapelde opstelling zelf weinig heeft."
+  },
+  "Stapel-2.0": {
+    "tagline": "Gestapeld, met een grote lade onderin",
+    "kern": "Dezelfde gestapelde opstelling als de Stapel 1.0, met onderin een ruime lade voor wasmiddel, wasnetjes en andere spullen. De uittrekbare plank zit op een prettige hoogte.",
+    "gebruik": "Voor wie weinig vloerruimte heeft en toch alles opgeruimd wil hebben.",
+    "plusTagline": "Gestapeld, met lade en extra zijkasten",
+    "plus": "Wasmachine en droger staan boven elkaar, met een ruime lade onderin en een uittrekbare plank. Met de zijkasten erbij heb je ook plek voor handdoeken en schoonmaakmiddelen."
+  },
+  "Stapel-3.0": {
+    "tagline": "Gestapeld, met lade en zijkast",
+    "kern": "De meest complete kast uit de Stapel-serie: een stapelframe voor wasmachine en droger, een ruime lade onderin, een uittrekbare plank en een extra kast aan de zijkant.",
+    "gebruik": "Je bespaart vloerruimte door te stapelen en hebt toch een volwaardige kast voor al je wasspullen.",
+    "plusTagline": "Gestapeld, met zijkast en extra zijkasten",
+    "plus": "Een stapelframe met onderlade, uittrekbare plank en zijkast, uitgebreid met extra zijkasten. De machines nemen de breedte van één machine in; de rest van de wand is opbergruimte."
+  },
+  "Enkel-1.0": {
+    "tagline": "Eén machine op werkhoogte",
+    "kern": "Een kast voor één wasmachine of droger. De machine staat op werkhoogte, met een uittrekbare plank voor de wasmand en lades onderin.",
+    "gebruik": "De leidingen zitten achter de kast, zodat de wasruimte er opgeruimd uitziet.",
+    "plusTagline": "Eén machine, met extra zijkasten",
+    "plus": "Eén machine op werkhoogte, met lades onderin en een uittrekbare plank. De zijkasten bieden plaats aan wasmiddel, wasnetjes en doekjes; de leidingen blijven achter de kast uit het zicht."
+  },
+  "Enkel-2.0": {
+    "tagline": "Compact, met opbergruimte onder de machine",
+    "kern": "Een compacte kast voor één machine, met een uittrekbare plank en daaronder opbergruimte voor wasmiddel, doekjes of een wasnetje.",
+    "gebruik": "Geschikt voor een kleine wasruimte, of als je wasmachine en droger niet bij elkaar staan.",
+    "plusTagline": "Compact model, met extra zijkasten",
+    "plus": "De compacte kast voor één machine, met een uittrekbare plank en opbergruimte eronder, krijgt hier extra zijkasten. Zo blijft alles wat je bij het wassen gebruikt binnen handbereik."
+  },
+  "Enkel-3.0": {
+    "tagline": "Eén machine, met een kast links",
+    "kern": "Deze kast heeft een ruim vak onder de machine en links een extra kastgedeelte voor flacons, wasmiddel of strijkspullen. De uittrekbare plank zit onder de machine.",
+    "gebruik": "Voor wie één machine heeft en toch een complete kast wil.",
+    "plusTagline": "Kast links en extra zijkasten",
+    "plus": "Een ruim vak onder de machine, een kast links en extra zijkasten: veel opbergruimte rond één machine. De uittrekbare plank onder de machine blijft."
+  },
+  "Enkel-4.0": {
+    "tagline": "De smalste kast, voor één machine",
+    "kern": "Met 67,5 cm is dit de smalste kast: breed genoeg voor één wasmachine of droger op werkhoogte. Onder de machine zitten een uittrekbare plank en een opberglade.",
+    "gebruik": "Past in een nis of smalle hoek waar een bredere kast niet kan staan.",
+    "plusTagline": "Smal model, met extra zijkasten",
+    "plus": "De smalste kast uit de serie, met uittrekbare plank en opberglade onder de machine, wordt met zijkasten 167,5 cm breed. Voor wie één machine heeft en wel kastruimte wil."
+  },
+  "Enkel-5.0": {
+    "tagline": "Met zijkast en wasmandsysteem",
+    "kern": "Naast de machine zit een kast met een ingebouwd wasmandsysteem. Onder de machine vind je de uittrekbare plank en een ruime opberglade.",
+    "gebruik": "Vuile was, wasmiddel en wasnetjes hebben zo elk een eigen plek, in een kast van 2 meter hoog.",
+    "plusTagline": "Wasmandsysteem en extra zijkasten",
+    "plus": "Een kast van 2 meter hoog met uittrekbare plank, opberglade en ingebouwd wasmandsysteem, aangevuld met extra zijkasten. Vuile was, wasmiddel en doekjes hebben elk een eigen plek."
+  },
+  "Enkel-6.0": {
+    "tagline": "Extra diepe zijkast en wasmandsysteem",
+    "kern": "De Enkel 6.0 heeft een extra diepe kast aan de zijkant en een ingebouwd wasmandsysteem om de was te sorteren. Op de uittrekbare plank onder de machine werk je op hoogte.",
+    "gebruik": "Voor wie één machine heeft en veel wil opbergen.",
+    "plusTagline": "Wasmandsysteem, diepe kast en extra zijkasten",
+    "plus": "Uittrekbare plank, ingebouwd wasmandsysteem en extra zijkasten voor wasmiddel, wasverzachter en wasnetjes. Je sorteert de was in de kast zelf, zonder losse manden op de vloer."
+  },
+  "Enkel-7.0": {
+    "tagline": "De meest complete kast voor één machine",
+    "kern": "Een ruime opberglade, een uittrekbare plank, een extra diepe zijkast en een ingebouwd wasmandsysteem: de Enkel 7.0 heeft alles uit de serie in één kast.",
+    "gebruik": "Met 167,5 cm breed en 200 cm hoog is het de grootste standaardkast voor één machine.",
+    "plusTagline": "Alles uit de Enkel-serie, plus extra zijkasten",
+    "plus": "Opberglade, uittrekbare plank, wasmandsysteem en extra zijkasten rond één machine. Met 267,5 cm breed is dit de grootste kast uit de Enkel-serie."
+  }
+}

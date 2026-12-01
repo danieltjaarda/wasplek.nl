@@ -1,0 +1,318 @@
+{
+  "common": {
+    "search": "Zoeken",
+    "cart": "Winkelwagen",
+    "menu": "Menu",
+    "close": "Sluiten",
+    "loading": "Laden...",
+    "error": "Er is iets misgegaan",
+    "retry": "Opnieuw proberen",
+    "contactUs": "Contact",
+    "aboutUs": "Over Ons"
+  },
+  "cookies": {
+    "banner": {
+      "title": "🍪 We gebruiken cookies",
+      "description": "We gebruiken cookies om je ervaring te verbeteren en onze website te analyseren. Door verder te gaan, ga je akkoord met ons cookiebeleid.",
+      "moreInfo": "Meer informatie",
+      "settings": "Instellingen",
+      "acceptNecessary": "Alleen Noodzakelijk",
+      "acceptAll": "Alles Accepteren"
+    },
+    "settings": {
+      "title": "Cookie Instellingen",
+      "close": "Sluit instellingen",
+      "description": "We gebruiken cookies om je ervaring op onze website te verbeteren. Je kunt hieronder aangeven welke cookies je wilt accepteren.",
+      "necessary": {
+        "title": "Noodzakelijke Cookies",
+        "status": "Altijd actief",
+        "description": "Deze cookies zijn essentieel voor het functioneren van de website. Ze kunnen niet worden uitgeschakeld."
+      },
+      "statistics": {
+        "title": "Statistiek Cookies",
+        "description": "Deze cookies helpen ons begrijpen hoe bezoekers onze website gebruiken. Bijvoorbeeld Google Analytics."
+      },
+      "marketing": {
+        "title": "Marketing Cookies",
+        "description": "Deze cookies worden gebruikt voor gepersonaliseerde advertenties. Bijvoorbeeld Meta Pixel (Facebook)."
+      },
+      "save": "Instellingen Opslaan",
+      "cancel": "Annuleren"
+    }
+  },
+  "emailPopup": {
+    "title": "Ontgrendel",
+    "titleHighlight": "voor 5% korting!",
+    "emailPlaceholder": "Voer je e-mailadres in",
+    "submitButton": "ONTGRENDEL JE KORTING",
+    "submitButtonLoading": "BEZIG...",
+    "saveLaterButton": "KORTING BEWAREN VOOR LATER",
+    "closeButton": "Sluiten",
+    "success": {
+      "title": "Bedankt!",
+      "message": "Je kortingscode is onderweg naar je inbox!",
+      "spamWarning": "Check ook je spam/ongewenste e-mail folder!"
+    },
+    "error": "Er ging iets mis bij het aanmelden. Probeer het opnieuw."
+  },
+  "nav": {
+    "alles": "Shop alles",
+    "over-ons": "Over ons",
+    "contact": "Contact",
+    "blog": "Blog",
+    "b2b": "Zakelijk",
+    "products": "Producten"
+  },
+  "footer": {
+    "topProducts": {
+      "title": "Topproducten"
+    },
+    "shop": {
+      "title": "Shop"
+    },
+    "help": {
+      "title": "Hulp"
+    },
+    "legal": {
+      "title": "Juridisch",
+      "privacy": "Privacy",
+      "terms": "Algemene voorwaarden",
+      "rightOfWithdrawal": "Herroepingsrecht"
+    },
+    "contact": {
+      "title": "Contact met ons",
+      "phone": "085 060 8618",
+      "email": "info@wasplek.nl",
+      "hours": "Ma-Vr: 9:00-17:00"
+    },
+    "privacyPolicy": "Privacy-beleid",
+    "terms": "Algemene Voorwaarden",
+    "colophon": "Colofon",
+    "rightOfWithdrawal": "Herroepingsrecht"
+  },
+  "whatsapp": {
+    "title": "Vragen over onze producten?",
+    "description": "We helpen je graag. Chat met ons via WhatsApp voor advies over de kast die in jouw wasruimte past.",
+    "cta": "Chat via WhatsApp",
+    "hours": "Ma - Vr | 07:00 - 16:00 uur",
+    "defaultMessage": "Hallo! Ik heb een vraag over jullie producten."
+  },
+  "cart": {
+    "title": "Winkelwagen",
+    "empty": "Je winkelwagen is leeg",
+    "continueShopping": "Verder winkelen",
+    "subtotal": "Subtotaal",
+    "shipping": "Verzending",
+    "shippingFree": "Gratis",
+    "vat": "BTW",
+    "total": "Totaal",
+    "checkout": "Afrekenen",
+    "remove": "Verwijderen",
+    "quantity": "Aantal",
+    "update": "Bijwerken",
+    "clearCart": "Winkelwagen Legen",
+    "freeShippingNote": "Gratis verzending vanaf €50",
+    "deliveryDate": "Morgen geleverd op {{date}}",
+    "emptyMessage": "Je winkelwagen is leeg",
+    "startShopping": "Begin met winkelen",
+    "redirecting": "Je wordt doorgestuurd naar de checkout...",
+    "addMore": "Voeg nog €{{amount}} toe voor gratis verzending",
+    "qualifyFreeShipping": "Je hebt recht op gratis verzending!"
+  },
+  "seo": {
+    "title": "Wasplek: stel je eigen wasmachinekast samen",
+    "description": "Wasplek maakt van je washok een wasplek. Kies een wasmachinekast uit drie series of stel er zelf een samen die past bij jouw ruimte. Met 10 jaar garantie."
+  },
+  "contact": {
+    "header": {
+      "title": "Contact met ons",
+      "subtitle": "Heb je een vraag over onze producten of service? Neem gerust contact met ons op. We helpen je graag verder!"
+    },
+    "info": {
+      "title": "Contactgegevens",
+      "phone": {
+        "title": "Telefoon",
+        "number": "085 060 8618",
+        "description": "Voor vragen en ondersteuning"
+      },
+      "email": {
+        "title": "E-mail",
+        "address": "info@wasplek.nl",
+        "description": "We reageren binnen 24 uur"
+      },
+      "hours": {
+        "title": "Openingstijden",
+        "weekdays": "Maandag - Vrijdag: 07:00 - 16:00",
+        "weekend": "Weekend: Gesloten"
+      },
+      "address": {
+        "title": "Adres",
+        "company": "Noord Trading B.V. (h/o Wasplek)",
+        "street": "Brandemeer 4a",
+        "postalCity": "8501TV Joure",
+        "country": "Nederland"
+      },
+      "quickActions": {
+        "title": "Snelle acties",
+        "call": "Bel ons nu",
+        "email": "Stuur e-mail"
+      }
+    },
+    "form": {
+      "title": "Stuur ons een bericht",
+      "firstName": "Voornaam",
+      "lastName": "Achternaam",
+      "email": "E-mailadres",
+      "phone": "Telefoonnummer (optioneel)",
+      "subject": {
+        "label": "Onderwerp",
+        "placeholder": "Selecteer een onderwerp",
+        "options": {
+          "productQuestion": "Productvraag",
+          "order": "Bestelling",
+          "return": "Retour/Ruiling",
+          "support": "Technische ondersteuning",
+          "complaint": "Klacht",
+          "other": "Anders"
+        }
+      },
+      "message": {
+        "label": "Bericht",
+        "placeholder": "Beschrijf je vraag of opmerking..."
+      },
+      "submit": "Verstuur bericht"
+    },
+    "faq": {
+      "title": "Veelgestelde vragen",
+      "subtitle": "Misschien staat je vraag hier al tussen",
+      "questions": [
+        {
+          "question": "Hoe kan ik contact opnemen?",
+          "answer": "Je kunt ons bereiken via telefoon (085 060 8618), e-mail (info@wasplek.nl) of via het contactformulier op deze pagina."
+        },
+        {
+          "question": "Wat zijn de openingstijden?",
+          "answer": "We zijn bereikbaar van maandag tot vrijdag van 07:00 tot 16:00 uur."
+        },
+        {
+          "question": "Hoe snel krijg ik antwoord?",
+          "answer": "We reageren binnen 24 uur op e-mails en berichten via het contactformulier. Voor telefonische vragen zijn we direct beschikbaar tijdens openingstijden."
+        },
+        {
+          "question": "Kan ik langskomen in een showroom?",
+          "answer": "Neem contact met ons op om de mogelijkheden te bespreken en een afspraak in te plannen."
+        }
+      ]
+    }
+  },
+  "privacy": {
+    "header": {
+      "title": "Privacybeleid",
+      "subtitle": "Hoe wij omgaan met jouw persoonlijke gegevens"
+    },
+    "sections": [
+      {
+        "title": "1. Inleiding",
+        "content": [
+          "Noord Trading B.V., handelend onder de naam Wasplek, hecht veel waarde aan de bescherming van uw persoonlijke gegevens en de privacy van onze bezoekers. Wij gaan zorgvuldig om met persoonlijke gegevens en houden ons aan de geldende wet- en regelgeving, waaronder de Algemene Verordening Gegevensbescherming (AVG).",
+          "In dit privacybeleid leggen wij uit welke persoonlijke gegevens wij verzamelen, waarom wij deze verzamelen, hoe wij deze gebruiken en welke rechten u heeft met betrekking tot uw persoonlijke gegevens.",
+          "Dit privacybeleid is van toepassing op alle diensten die worden aangeboden door Noord Trading B.V. (h/o Wasplek) via onze website, webshop en andere kanalen."
+        ]
+      },
+      {
+        "title": "2. Welke gegevens verzamelen wij?",
+        "intro": "Wij verzamelen alleen die persoonlijke gegevens die noodzakelijk zijn voor het uitvoeren van onze diensten. Dit kunnen de volgende gegevens zijn:",
+        "categories": [
+          {
+            "title": "Contactgegevens:",
+            "items": [
+              "Voor- en achternaam",
+              "E-mailadres",
+              "Telefoonnummer",
+              "Bedrijfsnaam (indien van toepassing)"
+            ]
+          },
+          {
+            "title": "Adresgegevens:",
+            "items": [
+              "Straatnaam en huisnummer",
+              "Postcode en woonplaats",
+              "Land",
+              "Afwijkend bezorgadres (indien van toepassing)"
+            ]
+          },
+          {
+            "title": "Bestellingsgegevens:",
+            "items": [
+              "Bestellingsgeschiedenis",
+              "Productvoorkeuren",
+              "Betaalgegevens (via beveiligde externe diensten)",
+              "Communicatie over uw bestelling"
+            ]
+          },
+          {
+            "title": "Website gebruiksgegevens:",
+            "items": [
+              "IP-adres",
+              "Browsertype en -versie",
+              "Bezochte pagina's en klikgedrag",
+              "Cookies en vergelijkbare technologieën"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "3. Waarom verzamelen wij deze gegevens?",
+        "intro": "Wij gebruiken uw persoonlijke gegevens voor de volgende doeleinden:",
+        "purposes": [
+          "Het verwerken en afhandelen van uw bestellingen",
+          "Het leveren van producten op het door u opgegeven adres",
+          "Het versturen van orderbevestigingen en statusupdates",
+          "Het beantwoorden van vragen en het bieden van klantenservice",
+          "Het verbeteren van onze website en diensten",
+          "Het naleven van wettelijke verplichtingen",
+          "Het versturen van nieuwsbrieven (alleen met uw toestemming)"
+        ]
+      },
+      {
+        "title": "4. Uw rechten",
+        "intro": "U heeft onder de AVG verschillende rechten met betrekking tot uw persoonlijke gegevens:",
+        "rights": [
+          {
+            "title": "Recht op inzage",
+            "description": "U kunt opvragen welke gegevens wij van u hebben"
+          },
+          {
+            "title": "Recht op rectificatie",
+            "description": "U kunt onjuiste gegevens laten corrigeren"
+          },
+          {
+            "title": "Recht op verwijdering",
+            "description": "U kunt verzoeken om uw gegevens te laten verwijderen"
+          },
+          {
+            "title": "Recht op beperking",
+            "description": "U kunt de verwerking van uw gegevens laten beperken"
+          },
+          {
+            "title": "Recht op overdraagbaarheid",
+            "description": "U kunt uw gegevens opvragen in een leesbaar formaat"
+          },
+          {
+            "title": "Recht op bezwaar",
+            "description": "U kunt bezwaar maken tegen de verwerking van uw gegevens"
+          }
+        ]
+      }
+    ],
+    "contact": {
+      "title": "Contact",
+      "intro": "Heeft u vragen over dit privacybeleid of wilt u gebruik maken van uw rechten? Neem dan contact met ons op:",
+      "company": "Noord Trading B.V. (h/o Wasplek)",
+      "email": "E-mail: info@wasplek.nl",
+      "phone": "Telefoon: 085 060 8618",
+      "address": "Adres: Brandemeer 4a, 8501TV Joure, Nederland"
+    },
+    "lastUpdated": "Laatst bijgewerkt: Januari 2024"
+  }
+}

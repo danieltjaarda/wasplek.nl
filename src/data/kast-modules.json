@@ -1,0 +1,422 @@
+[
+ {
+  "code": "WDLT",
+  "naam": "Stapelkast",
+  "uitleg": "Wasmachine en droger boven elkaar",
+  "soort": "onder",
+  "breedte": 68,
+  "hoogte": 200,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/53291186094408",
+    "sku": "WDLTW",
+    "prijs": 218.96,
+    "was": 340,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdlt-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/53291186094408",
+    "sku": "WDLTW",
+    "prijs": 218.96,
+    "was": 340,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdlt-wit-zilver.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/53291185701192",
+    "sku": "WDLTA",
+    "prijs": 218.96,
+    "was": 340,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdlt-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/53291185701192",
+    "sku": "WDLTA",
+    "prijs": 218.96,
+    "was": 340,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdlt-antraciet-zilver.webp"
+   }
+  }
+ },
+ {
+  "code": "WDS",
+  "naam": "Wasmachinekast",
+  "uitleg": "Eén machine op werkhoogte, met lade en deurtjes eronder",
+  "soort": "onder",
+  "breedte": 68,
+  "hoogte": 162,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/52058529595720",
+    "sku": "WDSW-2",
+    "prijs": 276.28,
+    "was": 429,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wds-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/49360541024584",
+    "sku": "WDSW",
+    "prijs": 276.28,
+    "was": 429,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wds-wit-zwart.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/52058512458056",
+    "sku": "WDSA-2",
+    "prijs": 276.28,
+    "was": 429,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wds-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/49744026075464",
+    "sku": "WDSA",
+    "prijs": 276.28,
+    "was": 429,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wds-antraciet-zwart.webp"
+   }
+  }
+ },
+ {
+  "code": "WDO50",
+  "naam": "Open kast",
+  "uitleg": "Hoge kast met open vakken",
+  "soort": "onder",
+  "breedte": 50,
+  "hoogte": 162,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/49743972598088",
+    "sku": "WDO50W",
+    "prijs": 197.06,
+    "was": 306,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdo50-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/49743972598088",
+    "sku": "WDO50W",
+    "prijs": 197.06,
+    "was": 306,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdo50-wit-zilver.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/49744085549384",
+    "sku": "WDO50A",
+    "prijs": 197.06,
+    "was": 306,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdo50-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/49744085549384",
+    "sku": "WDO50A",
+    "prijs": 197.06,
+    "was": 306,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdo50-antraciet-zilver.webp"
+   }
+  }
+ },
+ {
+  "code": "WDG50",
+  "naam": "Hoge kast",
+  "uitleg": "Hoge kast met één deur",
+  "soort": "onder",
+  "breedte": 50,
+  "hoogte": 162,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/52058524156232",
+    "sku": "WDG50W-2",
+    "prijs": 198.35,
+    "was": 308,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdg50-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/49743945204040",
+    "sku": "WDG50W",
+    "prijs": 198.35,
+    "was": 308,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdg50-wit-zwart.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/52058424475976",
+    "sku": "WDG50A-2",
+    "prijs": 198.35,
+    "was": 308,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdg50-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/49744071590216",
+    "sku": "WDG50A",
+    "prijs": 198.35,
+    "was": 308,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdg50-antraciet-zwart.webp"
+   }
+  }
+ },
+ {
+  "code": "WDSP",
+  "naam": "Onderkast met deur",
+  "uitleg": "Lage kast; het aanrechtblad wordt niet meegeleverd",
+  "soort": "onder",
+  "breedte": 50,
+  "hoogte": 93,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/53151920816456",
+    "sku": "WDSPU50W-2",
+    "prijs": 164.22,
+    "was": 250,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdsp-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/53151920750920",
+    "sku": "WDSPU50W",
+    "prijs": 164.22,
+    "was": 255,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdsp-wit-zwart.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/53151916949832",
+    "sku": "WDSPU50A-2",
+    "prijs": 164.22,
+    "was": 255,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdsp-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/53151916917064",
+    "sku": "WDSPU50A",
+    "prijs": 164.22,
+    "was": 255,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdsp-antraciet-zwart.webp"
+   }
+  }
+ },
+ {
+  "code": "WDUS",
+  "naam": "Onderkast met lades",
+  "uitleg": "Lage kast met drie lades; het aanrechtblad wordt niet meegeleverd",
+  "soort": "onder",
+  "breedte": 50,
+  "hoogte": 93,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/53151922848072",
+    "sku": "WDUS503SKW-2",
+    "prijs": 251.16,
+    "was": 390,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdus-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/53151922192712",
+    "sku": "WDUS503SKW",
+    "prijs": 251.16,
+    "was": 390,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdus-wit-zwart.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/53151917703496",
+    "sku": "WDUS503SKA-2",
+    "prijs": 251.16,
+    "was": 390,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdus-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/53151917572424",
+    "sku": "WDUS503SKA",
+    "prijs": 251.16,
+    "was": 390,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wdus-antraciet-zwart.webp"
+   }
+  }
+ },
+ {
+  "code": "WDA68H",
+  "naam": "Hoge bovenkast",
+  "uitleg": "Bovenkast van 76 cm hoog",
+  "soort": "boven",
+  "breedte": 68,
+  "hoogte": 76,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/53151919866184",
+    "sku": "WDA68H76W-2",
+    "prijs": 144.9,
+    "was": 225,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda68h-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/53151918063944",
+    "sku": "WDA68H76W",
+    "prijs": 144.9,
+    "was": 225,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda68h-wit-zwart.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/53151905186120",
+    "sku": "WDA68H76A-2",
+    "prijs": 144.9,
+    "was": 225,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda68h-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/53151906333000",
+    "sku": "WDA68H76A",
+    "prijs": 144.9,
+    "was": 225,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda68h-antraciet-zwart.webp"
+   }
+  }
+ },
+ {
+  "code": "WDA68",
+  "naam": "Bovenkast",
+  "uitleg": "Bovenkast van 38 cm hoog",
+  "soort": "boven",
+  "breedte": 68,
+  "hoogte": 38,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/52058527727944",
+    "sku": "WDA68W-2",
+    "prijs": 95.96,
+    "was": 149,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda68-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/49743873737032",
+    "sku": "WDA68W",
+    "prijs": 95.96,
+    "was": 149,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda68-wit-zwart.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/52058509738312",
+    "sku": "WDA68A-2",
+    "prijs": 95.96,
+    "was": 149,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda68-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/49744030957896",
+    "sku": "WDA68A",
+    "prijs": 95.96,
+    "was": 149,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda68-antraciet-zwart.webp"
+   }
+  }
+ },
+ {
+  "code": "WDA50H",
+  "naam": "Hoge bovenkast",
+  "uitleg": "Bovenkast van 76 cm hoog",
+  "soort": "boven",
+  "breedte": 50,
+  "hoogte": 76,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/53151920521544",
+    "sku": "WDA50H76W-2",
+    "prijs": 138.46,
+    "was": 215,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda50h-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/53151920259400",
+    "sku": "WDA50H76W",
+    "prijs": 138.46,
+    "was": 215,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda50h-wit-zwart.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/53151916491080",
+    "sku": "WDA50H76A-2",
+    "prijs": 138.46,
+    "was": 215,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda50h-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/53151915966792",
+    "sku": "WDA50H76A",
+    "prijs": 138.46,
+    "was": 215,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda50h-antraciet-zwart.webp"
+   }
+  }
+ },
+ {
+  "code": "WDA50",
+  "naam": "Bovenkast",
+  "uitleg": "Bovenkast van 38 cm hoog",
+  "soort": "boven",
+  "breedte": 50,
+  "hoogte": 38,
+  "uitvoeringen": {
+   "wit-zilver": {
+    "id": "gid://shopify/ProductVariant/52058527334728",
+    "sku": "WDA50W-2",
+    "prijs": 69.55,
+    "was": 108,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda50-wit-zilver.webp"
+   },
+   "wit-zwart": {
+    "id": "gid://shopify/ProductVariant/49743908012360",
+    "sku": "WDA50W",
+    "prijs": 69.55,
+    "was": 108,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda50-wit-zwart.webp"
+   },
+   "antraciet-zilver": {
+    "id": "gid://shopify/ProductVariant/52058504986952",
+    "sku": "WDA50A-2",
+    "prijs": 69.55,
+    "was": 108,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda50-antraciet-zilver.webp"
+   },
+   "antraciet-zwart": {
+    "id": "gid://shopify/ProductVariant/49744044032328",
+    "sku": "WDA50A",
+    "prijs": 69.55,
+    "was": 108,
+    "leverbaar": true,
+    "foto": "/kasten/modules/wda50-antraciet-zwart.webp"
+   }
+  }
+ }
+]
