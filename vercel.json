@@ -1,15 +1,7 @@
 {
-  "regions": ["iad1", "cdg1"]
+  "framework": "nextjs",
+  "regions": [
+    "iad1",
+    "cdg1"
+  ]
 }
-
-
-
-
-
-
-
-
-
-
-
-
