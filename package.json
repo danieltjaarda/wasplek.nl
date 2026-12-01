@@ -57,5 +57,8 @@
     "firefox >= 78",
     "safari >= 14",
     "edge >= 88"
-  ]
+  ],
+  "engines": {
+    "node": "22.x"
+  }
 }
