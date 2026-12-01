@@ -460,8 +460,8 @@ export default function Home({ initialProducts, vanafPrijzen = {} }: HomeProps) 
   return (
     <div className="min-h-screen" style={{ backgroundColor: '#f6f7f5' }}>
       {/* Hero Section */}
-      {/* Mobiel: het blok met de animatie van desktop (de demo van de samensteller) als hero,
-          met de kop erboven. Het hele blok is de link naar de samensteller. */}
+      {/* Mobiel: de demo van de samensteller als hero, in een kamer (foto van wand en vloer) waar de
+          muis de kasten neerzet, met de kop erboven. Het hele blok is de link naar de samensteller. */}
       <section className="md:hidden mx-3 mt-3 mb-2">
         <Link
           href="/samenstellen"
@@ -471,19 +471,21 @@ export default function Home({ initialProducts, vanafPrijzen = {} }: HomeProps) 
           // Op een kleine telefoon blijft de knop boven de zwevende knoppen (WhatsApp, cadeautje) onderin.
           style={{ height: 'clamp(27rem, calc(100svh - 12.5rem), 35rem)' }}
         >
-          <SamenstelDemo boven={156} />
+          <SamenstelDemo boven={156} kamer />
           <div className="relative z-10 h-full flex flex-col justify-between p-6">
             <div>
               <h1>
-                <span className="block text-[2rem] font-bold text-white leading-[1.06] mb-2">
-                  Van washok naar <span className="playfair-italic">wasplek</span>.
+                {/* Op een smalle telefoon iets kleiner, zodat de kop op twee regels blijft en boven de kasten past */}
+                <span className="block text-[length:min(2rem,9vw)] font-bold text-white leading-[1.06] mb-2">
+                  Bouw je <span className="playfair-italic">wasplek</span>, kast voor kast.
                 </span>
                 <span className="block text-sm font-normal text-white max-w-[17rem]">
-                  Wasmachinekasten die je zelf samenstelt, passend bij jouw ruimte.
+                  Stel je wasmachinekast zelf samen, passend bij jouw ruimte.
                 </span>
               </h1>
             </div>
-            <div className="inline-flex items-center justify-between bg-white/20 backdrop-blur-sm text-white pl-6 pr-4 py-3 rounded-full group-hover:bg-white/30 transition-colors border border-white/50 w-full">
+            {/* De knop staat op de lichte vloer: donker glas, zodat de witte tekst leesbaar blijft. */}
+            <div className="inline-flex items-center justify-between bg-black/45 backdrop-blur-sm text-white pl-6 pr-4 py-3 rounded-full group-hover:bg-black/55 transition-colors border border-white/40 w-full">
               <span className="text-lg font-semibold whitespace-nowrap">Nu samenstellen</span>
               <div className="w-6 h-6 rounded-full bg-white/30 backdrop-blur-sm border-2 border-white flex items-center justify-center">
                 <ArrowRight className="w-4 h-4 text-white -rotate-45 stroke-[3]" />

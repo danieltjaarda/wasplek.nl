@@ -1,55 +1,75 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import Image from 'next/image';
 import { Plus } from 'lucide-react';
 import { ALLE_MODULES, uitvoeringVan } from '@/lib/samensteller';
 
 // ============================================================
 // Doorlopende demo van de samensteller (rechterblok van de hero)
 // ------------------------------------------------------------
-// Een muis klikt op een plusje en er verschijnt een kast; daarna een
-// bovenkast, een ladekast en een hoge kast. Het is een vast verloop met de
+// Een muis klikt op een plusje en er verschijnt een kast, tot er een hele
+// wand staat: twee wasmachinekasten in het midden, een hoge kast aan beide
+// kanten en bovenkasten over de hele breedte. Het is een vast verloop met de
 // echte onderdelen; de bezoeker bedient het niet. Wie minder beweging wil, ziet de eindstand zonder animatie.
 // ============================================================
 
-// De opstelling in centimeters: x vanaf links, y vanaf de vloer.
-const BREEDTE = 168;
+// De opstelling in centimeters: x vanaf links, y vanaf de vloer. Ze is symmetrisch en wordt
+// in deze volgorde gebouwd: eerst de onderste rij vanuit het midden, dan de bovenkasten van
+// links naar rechts. Het plusvak van een onderdeel is te zien vanaf stap `vanaf` (zodra de
+// kast ernaast of eronder staat) tot erop geklikt is.
+const BREEDTE = 236;
 const HOOGTE = 238;
 
 const ONDERDELEN = [
-  { code: 'WDS', x: 50, y: 0, stap: 1 },
-  { code: 'WDA68H', x: 50, y: 162, stap: 2 },
-  { code: 'WDUS', x: 118, y: 0, stap: 3 },
-  { code: 'WDG50', x: 0, y: 0, stap: 4 },
-];
+  { code: 'WDS', x: 50, y: 0, vanaf: 0 },
+  { code: 'WDS', x: 118, y: 0, vanaf: 1 },
+  { code: 'WDG50', x: 186, y: 0, vanaf: 2 },
+  { code: 'WDG50', x: 0, y: 0, vanaf: 1 },
+  { code: 'WDA50H', x: 0, y: 162, vanaf: 4 },
+  { code: 'WDA68H', x: 50, y: 162, vanaf: 1 },
+  { code: 'WDA68H', x: 118, y: 162, vanaf: 2 },
+  { code: 'WDA50H', x: 186, y: 162, vanaf: 3 },
+].flatMap((deel, index) => {
+  const kast = ALLE_MODULES.find(m => m.code === deel.code);
+  const foto = kast && uitvoeringVan(kast, 'wit', 'zwart')?.foto;
+  // Onderdeel nummer 1 staat er na de eerste klik, nummer 2 na de tweede, enzovoort.
+  return kast && foto ? [{ ...deel, b: kast.breedte, h: kast.hoogte, foto, stap: index + 1 }] : [];
+});
 
-// De plusvakken: zichtbaar vanaf stap `vanaf` tot er in stap `tot` op geklikt is.
-const VAKKEN = [
-  { x: 50, y: 0, b: 68, h: 162, vanaf: 0, tot: 1 },
-  { x: 50, y: 162, b: 68, h: 76, vanaf: 1, tot: 2 },
-  { x: 118, y: 0, b: 50, h: 162, vanaf: 1, tot: 3 },
-  { x: 0, y: 0, b: 50, h: 162, vanaf: 1, tot: 4 },
-];
+// De kamer achter de demo (de hero op de telefoon): een foto van een lege wand met een eiken vloer.
+// De foto staat onderin het blok en is minstens `minBreedte` breed, zodat er onderin genoeg vloer is
+// voor de knop; in een breder blok groeit hij mee. De maten zijn die van de foto in pixels; op
+// `vloerlijn` gaat de wand over in de vloer. De kleuren vullen het blok zolang de foto nog laadt.
+const KAMER = {
+  foto: '/kasten/hero-kamer-mobiel.jpg',
+  breedte: 840,
+  hoogte: 1536,
+  vloerlijn: 1311,
+  minBreedte: 431,
+  kleuren: 'linear-gradient(180deg, #3a392d 0%, #555344 calc(100% - 115px), #ab957a calc(100% - 115px))',
+};
 
-type Doel = 'start' | 0 | 1 | 2 | 3 | 'knop';
+// Waar de muis heen gaat: het beginpunt, het plusvak van een onderdeel (nummer in de lijst) of de knop.
+type Doel = 'start' | number | 'knop';
 
-// Het verloop: wachten (ms), dan de muis ergens heen of klikken.
+// Het verloop: wachten (ms), dan de muis ergens heen of klikken. Per onderdeel gaat de muis
+// naar het plusvak en klikt; aan het eind gaat hij naar de knop en begint alles opnieuw.
 const VERLOOP: Array<{ wacht: number; ga?: Doel; klik?: number; verberg?: boolean; opnieuw?: boolean }> = [
-  { wacht: 800, ga: 0 },
-  { wacht: 950, klik: 1 },
-  { wacht: 900, ga: 1 },
-  { wacht: 950, klik: 2 },
-  { wacht: 900, ga: 2 },
-  { wacht: 950, klik: 3 },
-  { wacht: 900, ga: 3 },
-  { wacht: 950, klik: 4 },
+  ...ONDERDELEN.flatMap((deel, index) => [
+    { wacht: index === 0 ? 800 : 500, ga: index },
+    { wacht: 700, klik: deel.stap },
+  ]),
   { wacht: 1000, ga: 'knop' },
   { wacht: 2800, verberg: true },
   { wacht: 600, opnieuw: true },
 ];
 
-/** `boven`: aantal pixels dat bovenin vrij blijft, bijvoorbeeld voor een kop die over de demo heen staat. */
-export default function SamenstelDemo({ boven = 18 }: { boven?: number }) {
+/**
+ * `boven`: aantal pixels dat bovenin vrij blijft, bijvoorbeeld voor een kop die over de demo heen staat.
+ * `kamer`: de kasten komen in een kamer te staan (foto van wand en vloer) in plaats van op het donkere vlak.
+ */
+export default function SamenstelDemo({ boven = 18, kamer = false }: { boven?: number; kamer?: boolean }) {
   const vlakRef = useRef<HTMLDivElement>(null);
   const [maat, setMaat] = useState({ b: 0, h: 0 });
   const [stap, setStap] = useState(0);
@@ -73,7 +93,7 @@ export default function SamenstelDemo({ boven = 18 }: { boven?: number }) {
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       setRustig(true);
-      setStap(4);
+      setStap(ONDERDELEN.length);
       return;
     }
     let index = 0;
@@ -125,7 +145,9 @@ export default function SamenstelDemo({ boven = 18 }: { boven?: number }) {
   // Van centimeters naar pixels. Onderin blijft ruimte voor de knop.
   // In een smal blok (tablet) is de knop onderin lager.
   const smal = maat.b < 300;
-  const ONDER = smal ? 84 : 104;
+  // In de kamer staan de kasten op de vloer van de foto, een klein stukje vóór de wand.
+  const vloerband = ((KAMER.hoogte - KAMER.vloerlijn) / KAMER.breedte) * Math.max(KAMER.minBreedte, maat.b);
+  const ONDER = kamer ? Math.round(vloerband * 0.9) : smal ? 84 : 104;
   const BOVEN = boven;
   const schaal = maat.b > 0 ? Math.max(0.3, Math.min((maat.h - ONDER - BOVEN) / HOOGTE, (maat.b - 44) / BREEDTE)) : 0;
   const links = (maat.b - BREEDTE * schaal) / 2;
@@ -141,7 +163,7 @@ export default function SamenstelDemo({ boven = 18 }: { boven?: number }) {
   const muis = (() => {
     if (doel === 'start') return { x: maat.b - 36, y: maat.h - 150 };
     if (doel === 'knop') return { x: maat.b * 0.62, y: maat.h - 58 };
-    const v = VAKKEN[doel];
+    const v = ONDERDELEN[doel];
     const plek = vak(v.x, v.y, v.b, v.h);
     // De punt van de pijl zit linksboven in het plaatje, net naast het midden van het plusje.
     return { x: plek.left + plek.width / 2 - 2, y: plek.top + plek.height / 2 - 1 };
@@ -151,19 +173,34 @@ export default function SamenstelDemo({ boven = 18 }: { boven?: number }) {
     <div
       ref={vlakRef}
       className="absolute inset-0 overflow-hidden select-none"
-      style={{ background: 'linear-gradient(180deg, #2c313b 0%, #1f232b 100%)' }}
+      style={{ background: kamer ? KAMER.kleuren : 'linear-gradient(180deg, #2c313b 0%, #1f232b 100%)' }}
       aria-hidden="true"
     >
-      {/* Vloer */}
-      <div className="absolute inset-x-0 bottom-0" style={{ top: vloer - 4, background: 'linear-gradient(180deg, #171a20 0%, #121419 100%)', borderTop: '1px solid rgba(255,255,255,0.07)' }} />
+      {kamer ? (
+        // Alleen de telefoon toont de kamer; een breder scherm haalt de kleinste versie op.
+        <Image
+          src={KAMER.foto}
+          alt=""
+          width={KAMER.breedte}
+          height={KAMER.hoogte}
+          sizes={`(max-width: 455px) ${KAMER.minBreedte}px, (max-width: 767px) 100vw, 1px`}
+          preload
+          draggable={false}
+          className="absolute bottom-0 left-1/2 max-w-none -translate-x-1/2"
+          style={{ width: `max(${KAMER.minBreedte}px, 100%)`, height: 'auto' }}
+        />
+      ) : (
+        /* Vloer */
+        <div className="absolute inset-x-0 bottom-0" style={{ top: vloer - 4, background: 'linear-gradient(180deg, #171a20 0%, #121419 100%)', borderTop: '1px solid rgba(255,255,255,0.07)' }} />
+      )}
 
       {schaal > 0 && (
         <div style={{ opacity: zichtbaar ? 1 : 0, transition: 'opacity 500ms ease' }}>
           {/* Plusvakken */}
-          {VAKKEN.map((v, index) =>
-            stap >= v.vanaf && stap < v.tot ? (
+          {ONDERDELEN.map(v =>
+            stap >= v.vanaf && stap < v.stap ? (
               <div
-                key={`vak-${index}`}
+                key={`vak-${v.stap}`}
                 className={`absolute flex items-center justify-center rounded-md ${rustig ? '' : 'demo-vak'}`}
                 style={{ ...vak(v.x, v.y, v.b, v.h), border: '1.5px dashed rgba(255,255,255,0.4)' }}
               >
@@ -174,23 +211,24 @@ export default function SamenstelDemo({ boven = 18 }: { boven?: number }) {
             ) : null
           )}
 
-          {/* Kasten */}
-          {ONDERDELEN.map(deel => {
-            const module = ALLE_MODULES.find(m => m.code === deel.code);
-            const uitvoering = module ? uitvoeringVan(module, 'wit', 'zwart') : undefined;
-            if (!module || !uitvoering || stap < deel.stap) return null;
-            return (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                key={deel.code}
-                src={uitvoering.foto}
-                alt=""
-                draggable={false}
-                className={`absolute object-fill ${rustig ? '' : 'demo-kast'}`}
-                style={vak(deel.x, deel.y, module.breedte, module.hoogte)}
-              />
-            );
-          })}
+          {/* Kasten. In de kamer krijgen ze het warme licht van de foto en werpen ze samen één schaduw
+              op de wand en de vloer; het licht komt van rechts. */}
+          <div className="absolute inset-0" style={kamer ? { filter: 'sepia(0.16) brightness(0.93) drop-shadow(-12px 3px 12px rgba(0,0,0,0.5)) drop-shadow(0 2px 3px rgba(0,0,0,0.35))' } : undefined}>
+            {ONDERDELEN.map(deel =>
+              stap >= deel.stap ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  key={deel.stap}
+                  src={deel.foto}
+                  alt=""
+                  draggable={false}
+                  className={`absolute object-fill ${rustig ? '' : 'demo-kast'}`}
+                  // Een dun lijntje om elke kast, zodat de losse onderdelen in het witte vlak te zien blijven.
+                  style={{ ...vak(deel.x, deel.y, deel.b, deel.h), outline: '1px solid rgba(60,55,45,0.13)', outlineOffset: -1 }}
+                />
+              ) : null
+            )}
+          </div>
 
           {/* Klik: een kring op de plek van de muis */}
           {klik && <span className="absolute demo-kring rounded-full border-2 border-white" style={{ left: muis.x - 14, top: muis.y - 15, width: 36, height: 36 }} />}
@@ -207,7 +245,7 @@ export default function SamenstelDemo({ boven = 18 }: { boven?: number }) {
                 top: 0,
                 transform: `translate(${muis.x}px, ${muis.y}px) scale(${klik ? 0.82 : 1})`,
                 transformOrigin: '4px 3px',
-                transition: `transform ${klik ? 120 : 800}ms cubic-bezier(0.22, 1, 0.36, 1)`,
+                transition: `transform ${klik ? 120 : 650}ms cubic-bezier(0.22, 1, 0.36, 1)`,
               }}
             >
               <path d="M4 3l14.5 6.2-5.9 2.1-2.1 5.9L4 3z" fill="#ffffff" stroke="#111827" strokeWidth="1.4" strokeLinejoin="round" />
