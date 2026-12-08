@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
 import { useCookieConsent } from '@/contexts/CookieConsentContext';
 
@@ -13,6 +13,25 @@ declare global {
 export default function MicrosoftClarity({ projectId }: { projectId: string }) {
   const { consent } = useCookieConsent();
   const pathname = usePathname();
+  const laatsteSignaal = useRef('');
+
+  // Geeft de keuze uit de cookiemelding door aan Clarity. Voor bezoekers uit de EU zet
+  // Clarity alleen cookies, en volgt het een bezoek over meerdere pagina's, als de site
+  // dit signaal stuurt; zonder signaal telt elke pagina als een los bezoek.
+  const meldToestemming = (statistiek: boolean, marketing: boolean) => {
+    if (typeof window === 'undefined' || !window.clarity) return;
+    const signaal = `${statistiek}/${marketing}`;
+    if (laatsteSignaal.current === signaal) return;
+    laatsteSignaal.current = signaal;
+    try {
+      window.clarity('consentv2', {
+        ad_Storage: statistiek && marketing ? 'granted' : 'denied',
+        analytics_Storage: statistiek ? 'granted' : 'denied',
+      });
+    } catch (error) {
+      console.warn('Error sending consent to Microsoft Clarity:', error);
+    }
+  };
 
   useEffect(() => {
     // Don't load Clarity on checkout pages to avoid Shopify conflicts
@@ -36,15 +55,18 @@ export default function MicrosoftClarity({ projectId }: { projectId: string }) {
       script.async = true;
       script.src = 'https://www.clarity.ms/tag/' + encodeURIComponent(projectId);
       document.head.appendChild(script);
+      meldToestemming(true, !!consent?.marketing);
 
       console.log('Microsoft Clarity loaded');
     }
   }, [consent?.statistics, pathname]);
 
-  // Clear Clarity if consent is withdrawn
+  // Verandert de keuze terwijl Clarity al draait, dan gaat de nieuwe keuze erheen.
+  // Is de toestemming voor statistiek ingetrokken, dan wist Clarity zijn cookies en stopt het.
   useEffect(() => {
-    if (!consent?.statistics && typeof window !== 'undefined' && window.clarity) {
-      // Stop Clarity tracking
+    if (typeof window === 'undefined' || !window.clarity) return;
+    meldToestemming(!!consent?.statistics, !!consent?.marketing);
+    if (!consent?.statistics) {
       try {
         window.clarity('stop');
         console.log('Microsoft Clarity stopped');
@@ -52,7 +74,7 @@ export default function MicrosoftClarity({ projectId }: { projectId: string }) {
         console.warn('Error stopping Microsoft Clarity:', error);
       }
     }
-  }, [consent?.statistics]);
+  }, [consent?.statistics, consent?.marketing]);
 
   return null;
 }
