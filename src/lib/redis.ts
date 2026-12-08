@@ -21,11 +21,34 @@ function getRedis(): Redis | null {
 }
 
 // ============================================================
+// Voorvoegsel voor elke sleutel
+// ------------------------------------------------------------
+// Wasplek deelt zijn opslag met de Deskna-webshop (één Upstash-database). Elke
+// sleutel van Wasplek begint daarom met `wasplek:`, zodat de twee winkels nooit
+// elkaars bestellingen, producten, voorraad of kortingscodes lezen of
+// overschrijven. De rest van de code merkt daar niets van: het voorvoegsel gaat
+// er hier op en komt er hier weer af.
+//
+// Haal dit niet weg en maak het niet leeg zolang de opslag gedeeld wordt: zonder
+// voorvoegsel schrijft Wasplek in de gegevens van Deskna.
+// ============================================================
+export const SLEUTEL_VOORVOEGSEL = 'wasplek:';
+
+function metVoorvoegsel(key: string): string {
+  return SLEUTEL_VOORVOEGSEL + key;
+}
+
+function zonderVoorvoegsel(key: string): string {
+  return key.startsWith(SLEUTEL_VOORVOEGSEL) ? key.slice(SLEUTEL_VOORVOEGSEL.length) : key;
+}
+
+// ============================================================
 // In-memory fallback for local development (no Redis needed)
 // ============================================================
 const memoryStore = new Map<string, string>();
 
 async function kvGet<T>(key: string): Promise<T | null> {
+  key = metVoorvoegsel(key);
   const client = getRedis();
   if (client) {
     const val = await client.get<string>(key);
@@ -43,6 +66,7 @@ async function kvGet<T>(key: string): Promise<T | null> {
 }
 
 async function kvSet(key: string, value: unknown, options?: { ex?: number }): Promise<void> {
+  key = metVoorvoegsel(key);
   const client = getRedis();
   if (client) {
     // Upstash handles serialization — pass the value directly
@@ -57,6 +81,7 @@ async function kvSet(key: string, value: unknown, options?: { ex?: number }): Pr
 }
 
 async function kvDel(key: string): Promise<void> {
+  key = metVoorvoegsel(key);
   const client = getRedis();
   if (client) {
     await client.del(key);
@@ -66,6 +91,7 @@ async function kvDel(key: string): Promise<void> {
 }
 
 async function kvKeys(pattern: string): Promise<string[]> {
+  pattern = metVoorvoegsel(pattern);
   const client = getRedis();
   if (client) {
     const keys: string[] = [];
@@ -86,15 +112,16 @@ async function kvKeys(pattern: string): Promise<string[]> {
       }
     } while (cursor !== 0);
     
-    return keys;
+    return keys.map(zonderVoorvoegsel);
   }
   // In-memory fallback with simple pattern matching
   const regex = new RegExp('^' + pattern.replace(/\*/g, '.*') + '$');
-  return Array.from(memoryStore.keys()).filter(k => regex.test(k));
+  return Array.from(memoryStore.keys()).filter(k => regex.test(k)).map(zonderVoorvoegsel);
 }
 
 // Batch set — saves multiple keys in fewer round-trips using pipeline
 async function kvSetBatch(entries: { key: string; value: unknown }[]): Promise<void> {
+  entries = entries.map(({ key, value }) => ({ key: metVoorvoegsel(key), value }));
   const client = getRedis();
   if (client) {
     const pipeline = client.pipeline();
@@ -113,6 +140,7 @@ async function kvSetBatch(entries: { key: string; value: unknown }[]): Promise<v
 // Batch delete — deletes multiple keys in one round-trip
 async function kvDelBatch(keys: string[]): Promise<void> {
   if (keys.length === 0) return;
+  keys = keys.map(metVoorvoegsel);
   const client = getRedis();
   if (client) {
     const pipeline = client.pipeline();
@@ -128,6 +156,7 @@ async function kvDelBatch(keys: string[]): Promise<void> {
 }
 
 async function kvIncr(key: string): Promise<number> {
+  key = metVoorvoegsel(key);
   const client = getRedis();
   if (client) {
     return await client.incr(key);
@@ -145,6 +174,7 @@ async function kvIncr(key: string): Promise<number> {
 const memoryHashes = new Map<string, Map<string, string>>();
 
 async function kvHSet(key: string, field: string, value: unknown): Promise<void> {
+  key = metVoorvoegsel(key);
   const client = getRedis();
   if (client) {
     await client.hset(key, { [field]: value });
@@ -156,6 +186,7 @@ async function kvHSet(key: string, field: string, value: unknown): Promise<void>
 
 /** Verwijdert een veld; geeft terug of het er stond. */
 async function kvHDel(key: string, field: string): Promise<boolean> {
+  key = metVoorvoegsel(key);
   const client = getRedis();
   if (client) {
     return (await client.hdel(key, field)) > 0;
@@ -164,6 +195,7 @@ async function kvHDel(key: string, field: string): Promise<boolean> {
 }
 
 async function kvHGetAll<T>(key: string): Promise<Record<string, T>> {
+  key = metVoorvoegsel(key);
   const client = getRedis();
   if (client) {
     const all = await client.hgetall<Record<string, unknown>>(key);
